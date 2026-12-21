@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_tilt_shift",
+  "type": "effect",
+  "subType": "video",
+  "name": "Tilt-Shift (Miniatura)",
+  "category": "Desfoque & Foco",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_focus",
+      "label": "Linha de Foco",
+      "min": 0.1,
+      "max": 0.9,
+      "step": 0.01,
+      "default": 0.5
+    },
+    {
+      "key": "u_blur",
+      "label": "Desfoque",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.65
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

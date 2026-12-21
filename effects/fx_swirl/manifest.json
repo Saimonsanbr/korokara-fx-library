@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_swirl",
+  "type": "effect",
+  "subType": "video",
+  "name": "Redemoinho (Swirl)",
+  "category": "Distorção & Câmera",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_angle",
+      "label": "Torção",
+      "min": -4,
+      "max": 4,
+      "step": 0.05,
+      "default": 1.6
+    },
+    {
+      "key": "u_radius",
+      "label": "Raio",
+      "min": 0.1,
+      "max": 0.8,
+      "step": 0.01,
+      "default": 0.45
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

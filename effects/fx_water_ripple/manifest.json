@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_water_ripple",
+  "type": "effect",
+  "subType": "video",
+  "name": "Ondulação de Água",
+  "category": "Distorção & Câmera",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_amp",
+      "label": "Amplitude",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.45
+    },
+    {
+      "key": "u_freq",
+      "label": "Frequência",
+      "min": 5,
+      "max": 40,
+      "step": 1,
+      "default": 18
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

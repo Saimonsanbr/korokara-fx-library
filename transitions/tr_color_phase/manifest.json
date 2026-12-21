@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_color_phase",
+  "type": "transition",
+  "name": "Fase de Cor",
+  "category": "Luz, Cor & Orgânico",
+  "author": "gre",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.75,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

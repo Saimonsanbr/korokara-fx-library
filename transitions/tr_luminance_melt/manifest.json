@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_luminance_melt",
+  "type": "transition",
+  "name": "Derreter por Luz",
+  "category": "Luz, Cor & Orgânico",
+  "author": "0gust1",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.8,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

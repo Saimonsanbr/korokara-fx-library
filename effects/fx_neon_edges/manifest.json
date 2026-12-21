@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_neon_edges",
+  "type": "effect",
+  "subType": "video",
+  "name": "Bordas Neon",
+  "category": "Luz & Atmosfera",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_gain",
+      "label": "Brilho Neon",
+      "min": 0.5,
+      "max": 3,
+      "step": 0.05,
+      "default": 1.5
+    },
+    {
+      "key": "u_mix",
+      "label": "Mistura",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.85
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

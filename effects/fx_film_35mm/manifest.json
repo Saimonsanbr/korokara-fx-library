@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_film_35mm",
+  "type": "effect",
+  "subType": "video",
+  "name": "Película 35mm",
+  "category": "Retrô & Cinema",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_grain",
+      "label": "Granulação",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.45
+    },
+    {
+      "key": "u_fade",
+      "label": "Pretos Lavados",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.4
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

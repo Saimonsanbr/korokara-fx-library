@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_polka_dots",
+  "type": "transition",
+  "name": "Cortina de Pontos",
+  "category": "Glitch & Digital",
+  "author": "bobylito",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.7,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

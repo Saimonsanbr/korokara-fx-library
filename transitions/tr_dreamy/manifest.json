@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_dreamy",
+  "type": "transition",
+  "name": "Sonhador (Dreamy)",
+  "category": "Luz, Cor & Orgânico",
+  "author": "mikolalysenko",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.8,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

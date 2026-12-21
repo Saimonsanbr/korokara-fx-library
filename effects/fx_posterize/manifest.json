@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_posterize",
+  "type": "effect",
+  "subType": "video",
+  "name": "Posterizar (Cartoon)",
+  "category": "Glitch & Estilizado",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_levels",
+      "label": "Níveis de Cor",
+      "min": 2,
+      "max": 12,
+      "step": 1,
+      "default": 5
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

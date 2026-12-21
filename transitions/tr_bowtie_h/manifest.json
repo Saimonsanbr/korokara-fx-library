@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_bowtie_h",
+  "type": "transition",
+  "name": "Gravata Horizontal",
+  "category": "Cortes & Formas",
+  "author": "huynx",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.7,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

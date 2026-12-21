@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_super8",
+  "type": "effect",
+  "subType": "video",
+  "name": "Super 8",
+  "category": "Retrô & Cinema",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_warmth",
+      "label": "Calor Retrô",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.7
+    },
+    {
+      "key": "u_border",
+      "label": "Moldura",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.5
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

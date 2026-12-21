@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_old_film",
+  "type": "effect",
+  "subType": "video",
+  "name": "Filme Antigo",
+  "category": "Retrô & Cinema",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_sepia",
+      "label": "Tom Antigo",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.65
+    },
+    {
+      "key": "u_scratch",
+      "label": "Riscos & Grão",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.55
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

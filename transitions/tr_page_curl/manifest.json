@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_page_curl",
+  "type": "transition",
+  "name": "Virar Página",
+  "category": "Cortes & Formas",
+  "author": "Hewlett-Packard",
+  "license": "BSD 3 Clause",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.85,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

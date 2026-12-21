@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_color_halftone",
+  "type": "effect",
+  "subType": "video",
+  "name": "Meio-Tom (HQ / Jornal)",
+  "category": "Glitch & Estilizado",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_scale",
+      "label": "Tamanho Pontos",
+      "min": 0.2,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.5
+    },
+    {
+      "key": "u_mix",
+      "label": "Mistura",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.85
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

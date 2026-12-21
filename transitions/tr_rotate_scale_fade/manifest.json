@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_rotate_scale_fade",
+  "type": "transition",
+  "name": "Girar e Escalar",
+  "category": "Movimento & Câmera",
+  "author": "Fernando Kuteken",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.7,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

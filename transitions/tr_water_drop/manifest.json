@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_water_drop",
+  "type": "transition",
+  "name": "Gota de Água",
+  "category": "Luz, Cor & Orgânico",
+  "author": "Paweł Płóciennik",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.75,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

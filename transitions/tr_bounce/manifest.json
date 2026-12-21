@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_bounce",
+  "type": "transition",
+  "name": "Quicar (Bounce)",
+  "category": "Movimento & Câmera",
+  "author": "Adrian Purser",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.85,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

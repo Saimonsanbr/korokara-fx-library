@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_crosshatch",
+  "type": "effect",
+  "subType": "video",
+  "name": "Hachura (Ilustração)",
+  "category": "Glitch & Estilizado",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_density",
+      "label": "Densidade",
+      "min": 0.2,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.6
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

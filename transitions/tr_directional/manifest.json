@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_directional",
+  "type": "transition",
+  "name": "Deslizar Direcional",
+  "category": "Movimento & Câmera",
+  "author": "Gaëtan Renaudeau",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.6,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

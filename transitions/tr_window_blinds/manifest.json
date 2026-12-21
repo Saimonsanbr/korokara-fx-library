@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_window_blinds",
+  "type": "transition",
+  "name": "Persiana",
+  "category": "Cortes & Formas",
+  "author": "Fabien Benetou",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.7,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

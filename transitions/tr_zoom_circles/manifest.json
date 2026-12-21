@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_zoom_circles",
+  "type": "transition",
+  "name": "Zoom em Círculos",
+  "category": "Movimento & Câmera",
+  "author": "dycm8009",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.75,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

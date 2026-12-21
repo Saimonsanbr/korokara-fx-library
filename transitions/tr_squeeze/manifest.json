@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_squeeze",
+  "type": "transition",
+  "name": "Comprimir (Squeeze)",
+  "category": "Movimento & Câmera",
+  "author": "gre",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.6,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

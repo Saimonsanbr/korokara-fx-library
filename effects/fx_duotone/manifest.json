@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_duotone",
+  "type": "effect",
+  "subType": "video",
+  "name": "Duotone",
+  "category": "Cor & Tom",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_mix",
+      "label": "Intensidade",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.9
+    },
+    {
+      "key": "u_hue",
+      "label": "Paleta",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.15
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_kaleidoscope",
+  "type": "effect",
+  "subType": "video",
+  "name": "Caleidoscópio",
+  "category": "Distorção & Câmera",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_sides",
+      "label": "Lados",
+      "min": 3,
+      "max": 12,
+      "step": 1,
+      "default": 6
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

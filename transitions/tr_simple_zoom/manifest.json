@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_simple_zoom",
+  "type": "transition",
+  "name": "Zoom Simples",
+  "category": "Movimento & Câmera",
+  "author": "0gust1",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.6,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

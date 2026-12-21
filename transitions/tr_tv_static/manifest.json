@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_tv_static",
+  "type": "transition",
+  "name": "Estática de TV",
+  "category": "Glitch & Digital",
+  "author": "Brandon Anzaldi",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.55,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

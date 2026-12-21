@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_soft_flash",
+  "type": "effect",
+  "subType": "video",
+  "name": "Pulso de Flash",
+  "category": "Luz & Atmosfera",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_speed",
+      "label": "Ritmo",
+      "min": 0.5,
+      "max": 5,
+      "step": 0.1,
+      "default": 2
+    },
+    {
+      "key": "u_power",
+      "label": "Força",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.55
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

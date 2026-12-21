@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_hex_mosaic",
+  "type": "effect",
+  "subType": "video",
+  "name": "Mosaico Hexagonal",
+  "category": "Glitch & Estilizado",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_scale",
+      "label": "Tamanho",
+      "min": 8,
+      "max": 60,
+      "step": 1,
+      "default": 24
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_pixelate",
+  "type": "effect",
+  "subType": "video",
+  "name": "Pixelizar",
+  "category": "Glitch & Estilizado",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_size",
+      "label": "Tamanho Pixel",
+      "min": 2,
+      "max": 48,
+      "step": 1,
+      "default": 12
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

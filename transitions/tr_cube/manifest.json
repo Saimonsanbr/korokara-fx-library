@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_cube",
+  "type": "transition",
+  "name": "Cubo 3D",
+  "category": "Movimento & Câmera",
+  "author": "gre",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.8,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

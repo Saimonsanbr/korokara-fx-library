@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_grid_flip",
+  "type": "transition",
+  "name": "Grade Giratória",
+  "category": "Glitch & Digital",
+  "author": "TimDonselaar",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.8,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

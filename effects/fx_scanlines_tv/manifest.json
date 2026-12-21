@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "fx_scanlines_tv",
+  "type": "effect",
+  "subType": "video",
+  "name": "Scanlines TV",
+  "category": "Retrô & Cinema",
+  "author": "Korokara Studio",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "params": [
+    {
+      "key": "u_density",
+      "label": "Densidade",
+      "min": 0.2,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.6
+    },
+    {
+      "key": "u_opacity",
+      "label": "Opacidade",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.55
+    }
+  ],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}

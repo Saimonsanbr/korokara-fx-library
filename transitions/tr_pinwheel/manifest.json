@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tr_pinwheel",
+  "type": "transition",
+  "name": "Cata-vento",
+  "category": "Movimento & Câmera",
+  "author": "Mr Speaker",
+  "license": "MIT",
+  "version": "1.0.0",
+  "source": "official",
+  "defaultDurSec": 0.7,
+  "params": [],
+  "shader": "shader.glsl",
+  "preview": "thumb.webp"
+}
