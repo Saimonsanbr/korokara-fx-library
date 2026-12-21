@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T17:01:06.568Z",
+  "updatedAt": "2026-12-21T17:39:29.514Z",
   "effects": [
     {
       "id": "fx_bleach_bypass",
@@ -12,7 +12,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "9b9012e6daa4a94ac58862db4dfe260bb90c03e23b3a7c984a8ba2c6d428afa6",
+      "sha256": "6ca23cad8f98f4a27906cb8475078f7907804a43e3572da9a5cc1729855d5786",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_bleach_bypass/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_bleach_bypass/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_bleach_bypass/fx_bleach_bypass.kfx"
@@ -27,7 +27,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "e44e12a5c929eab3457026d1c8693ab0f5bff68e2eeeb009863f772d0c2858e8",
+      "sha256": "aa3556026981611b6dd7a0f9befa2e1a001f9ebb76b288f9a335a8749f03758f",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_bulge_pinch/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_bulge_pinch/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_bulge_pinch/fx_bulge_pinch.kfx"
@@ -42,7 +42,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "67776ceca18ea3ab8f0f7b00c3288b8ed8832e01e8536c87aaead4f10cfde5aa",
+      "sha256": "5da873540248aed8fe28f30f5136dae88364e0c627006f4a46b64f3656426587",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_cinema_bloom/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_cinema_bloom/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_cinema_bloom/fx_cinema_bloom.kfx"
@@ -57,7 +57,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "ac8332790471ad31380ddcda4263e5b96eedd322e3a897639c32995aab555eef",
+      "sha256": "811c92ad1c809bbc3ff88f8760d81ce30020a6e6095383b9f63462605bfb939e",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_cinema_gradient/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_cinema_gradient/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_cinema_gradient/fx_cinema_gradient.kfx"
@@ -72,7 +72,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "68fee7e5ae3374b9a9059d51eaa41a3a2eceae9189db76b9540524a2f9a25b26",
+      "sha256": "7ea64fa52e62d6faf63a76d8143d3f8c75c863dfa18e0300bcf7a9c355b9077d",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_color_halftone/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_color_halftone/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_color_halftone/fx_color_halftone.kfx"
@@ -87,7 +87,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "65797f95c6d1447d899f1954d04ebd53f80b21c8b1653d00509d1aa566ef4c38",
+      "sha256": "30e0e615005ea46c9acb4467b94e26794422b925724e908b9db6c21278b45961",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_crosshatch/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_crosshatch/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_crosshatch/fx_crosshatch.kfx"
@@ -102,7 +102,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "0fb70f8adadbce14150f24f19535df4dd290700ceb648a35e7b653dc09ceb5fd",
+      "sha256": "bc9d83fab3b0c8cd83a49608c8fba5d3fcbec31296062a407f1a17e9f64d369f",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_crt_monitor/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_crt_monitor/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_crt_monitor/fx_crt_monitor.kfx"
@@ -117,7 +117,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "f52d591edbe7c03268cd2411f58b25e758a6fb3f6511ec8e985d4252ca9d0363",
+      "sha256": "de6915165fc99abf3d921524ada53d622b9a5cf0bd9c380130898ad0a19f1031",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_cyberpunk/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_cyberpunk/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_cyberpunk/fx_cyberpunk.kfx"
@@ -132,7 +132,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "fd723fbe367d7599fdbfa5913f28576ea253da764172345331a8c088816929dc",
+      "sha256": "9dcdc03ffcaaf7f9ac912c5d12ce9fde6574b618f04c837ff8478ea0256e3e84",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_digital_glitch/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_digital_glitch/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_digital_glitch/fx_digital_glitch.kfx"
@@ -147,7 +147,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "d22903239c5232639b5ed758363e4632e67fc39f5dbea8cb77fbd8ef1e695e60",
+      "sha256": "4d8cc4b04e8c441594afddf1333e28e15c865069b60be20364a8a9edc6f1bea4",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_dot_screen/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_dot_screen/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_dot_screen/fx_dot_screen.kfx"
@@ -162,7 +162,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "b1bdbf6dc27a9f2afa7bc0669336c6167411add3a446ec74994789494bb22fce",
+      "sha256": "591144034e2e217672910fd978da36ae0c7b635491b7f178e78017bcc4f0706c",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_dreamy_glow/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_dreamy_glow/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_dreamy_glow/fx_dreamy_glow.kfx"
@@ -177,7 +177,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "aef96ecfe6ff89ef9c5c2f9a65c2f44893cb5ecb03a2fc3c032225a60a803818",
+      "sha256": "f760e9ce398b700c8282821c49fc048429444639f23bf6cb2fe70b54d66cf5d0",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_duotone/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_duotone/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_duotone/fx_duotone.kfx"
@@ -192,7 +192,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "a02788cfd900d320901b2623c663868c38c3305ba69e49dbb8050353f22b4e99",
+      "sha256": "d5e830f31589164d1afe6ae18e3423ea629b17d29fa4035b6e9c8df55a407c3e",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_edge_blur/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_edge_blur/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_edge_blur/fx_edge_blur.kfx"
@@ -207,7 +207,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "507e5e46d72b456ae92c1d6bc257bb6f70f29c8ed16c4b29ddce6342f1b2685f",
+      "sha256": "379ed4af4c70ae4217eb8175045d5eb9c3427cb18ce9dd98386d64d6f797720a",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_emboss/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_emboss/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_emboss/fx_emboss.kfx"
@@ -222,7 +222,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "d959480270ca12d455f515e367f381235cc4106700f8b9cf835d1f3ace00c051",
+      "sha256": "280646db3920d74ceb2185f04aedc7bf58f123211ede654e05676aca55e53861",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_film_35mm/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_film_35mm/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_film_35mm/fx_film_35mm.kfx"
@@ -237,7 +237,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "131cd590c0a2c151d8d4b079396975097f893049b8d7c298207e9228a1d8c843",
+      "sha256": "a416d9f2861a2c35197d399a40a8b6ac62feb55fba3998b555e71d8b73cc5cd3",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_fisheye/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_fisheye/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_fisheye/fx_fisheye.kfx"
@@ -252,7 +252,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "c11079014b73f450640d11f45f16184602aacb97a0ad755b556111d5dedc4111",
+      "sha256": "3c211ff225147ee058bbdb5600cd9075bcf33608dab9c5d0a47f80735000a864",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_godrays/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_godrays/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_godrays/fx_godrays.kfx"
@@ -267,7 +267,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "77540a478707559bf20429aca1ea88edce2df0e3010b4e84fe8615f1f142ec7e",
+      "sha256": "ec3c77cea6e5b522eb46ef1296946ef10c93f19dbb1a59f613b232d959c9e5ef",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_golden_halo/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_golden_halo/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_golden_halo/fx_golden_halo.kfx"
@@ -282,7 +282,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "90e58760a6f7c94ecd458c21d3db26b6f7328acde7beec6f071c8873fb8787ac",
+      "sha256": "4c195a374503c7cb1286d2c4c3aac0d5796cb04f659847f7b095f695b11e5228",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_hex_mosaic/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_hex_mosaic/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_hex_mosaic/fx_hex_mosaic.kfx"
@@ -297,7 +297,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "1129d5c45648e46975c50a3d54e1064327eed80481c96fe7c2b652f8fcf552d3",
+      "sha256": "9250b4e943c63f8e81e17d978be93b336fdefb2838285ec006b2cd98658151dc",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_kaleidoscope/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_kaleidoscope/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_kaleidoscope/fx_kaleidoscope.kfx"
@@ -312,7 +312,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "ba913189ee1e0a129f750409087642032830499637aa9ad3be3b26763a555ca9",
+      "sha256": "fb6433020a496f27645a465eefcbf2586048d73ea785f75a0a06fea8f8d352fd",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_letterbox_cinema/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_letterbox_cinema/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_letterbox_cinema/fx_letterbox_cinema.kfx"
@@ -327,7 +327,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "ef849a4bc35e76faae35c0eb83d20c6637004531cd60a915436e9a91ebdc765c",
+      "sha256": "28a3d85a2646831c86377c2f4a3f34f0eccb88f34f06d2a6bd5159ff65c37ad1",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_light_leak/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_light_leak/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_light_leak/fx_light_leak.kfx"
@@ -342,7 +342,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "ebdb7b74dd0cb0b32208e8be3074166b5e6b5deb15d7a2dc4080774fb865e4aa",
+      "sha256": "4bedaa37152b75d277298bd368077a8e1375f0e3cd57245a45311e11fb930296",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_mirror_h/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_mirror_h/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_mirror_h/fx_mirror_h.kfx"
@@ -357,7 +357,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "7b10247ae1faca39a55d1258a296d4af74da6a700ab105e96a09b6dce76a47a1",
+      "sha256": "1f3e3d230b7fea7f9373feedf8e095343c319b5d2b0b72cdcfd385a984936d19",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_mirror_quad/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_mirror_quad/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_mirror_quad/fx_mirror_quad.kfx"
@@ -372,7 +372,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "4bc2a2b8e454c0f569a0c4a5ed7f9054c81bb25bdb6b313b3c9b864751188309",
+      "sha256": "8b2a3fb40bb78434352b31408824c797433ae32bce46ca10538ab5dcd355e2f4",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_motion_blur/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_motion_blur/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_motion_blur/fx_motion_blur.kfx"
@@ -387,7 +387,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "dfe74e7919280244c2b0e34529f642a1a072c5b5c8cd4118cfff97b340f9edea",
+      "sha256": "d2f3ef36dc0538df5e18ed71bcdf82f404a2442ea26bc2de50c3dbc757901767",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_negative/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_negative/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_negative/fx_negative.kfx"
@@ -402,7 +402,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "32aca9a1f457c4acadef348c18902e06ed8327036bd094e32b11c93be93e6adc",
+      "sha256": "7e5f43332ed1d1c7b55e311c882128224f4ce7e194afd73669a777f49652abb5",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_neon_edges/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_neon_edges/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_neon_edges/fx_neon_edges.kfx"
@@ -417,7 +417,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "7bd3ceacf8d11c4a590bd85b9c8888eec45fb570f759206cd2424c6d550948c1",
+      "sha256": "482b7f753cfde315358393cd899d32f47c62d1a2cdbef422175d25ce4a5e2be3",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_noir_bw/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_noir_bw/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_noir_bw/fx_noir_bw.kfx"
@@ -432,7 +432,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "3558328543618a40ccfd0a4c010e31366137f1163a1a15a2d8b56c57916516c2",
+      "sha256": "911663e484fd3bedafafd48a4f5b037640a21812a126545c8471301c1260a795",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_old_film/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_old_film/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_old_film/fx_old_film.kfx"
@@ -447,7 +447,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "d61286ec71d1065af7b2cf6a7d89ee9ec6d87b1ba346a2c4f776b73c7069e02c",
+      "sha256": "069d5eb4ac757b0817f688bf59883f75f7afd9962dc9dbd8faeaa6a4ffe70235",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_pencil_sketch/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_pencil_sketch/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_pencil_sketch/fx_pencil_sketch.kfx"
@@ -462,7 +462,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "8899c5d384e777e4fdb34bc192b01a886273356cfc1390f6122b0176efa22e74",
+      "sha256": "b6700aef200f0b1a6680735d1d4e13021879c4cbdbdd15b8964b20bdb9e62ad8",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_pixelate/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_pixelate/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_pixelate/fx_pixelate.kfx"
@@ -477,7 +477,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "e72821179b5807920e90736f0f7f2664540500cb6578ca483ca54bdafea30f70",
+      "sha256": "974ce29bf00b835f0cbde9ad16154aec30b667c55516a884bf90cd4b0efe8ef4",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_posterize/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_posterize/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_posterize/fx_posterize.kfx"
@@ -492,7 +492,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "c85aa7946e20e261cf687989231b49111bf803e1877bedb35ecf639d94a2535e",
+      "sha256": "368c524bf115ae7ce5ad014d7ec3c8237c4f76530ea991996ff1b384b2debaa3",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_radial_blur/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_radial_blur/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_radial_blur/fx_radial_blur.kfx"
@@ -507,7 +507,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "9462948b5a92d39286e6c4414b324480bfeffc3ced3a094b65b852e29cb04daf",
+      "sha256": "987a8004e4271223b9cd4ab682994e159787f8e44780a4d4008c5cd47b6f72a4",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_rgb_split/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_rgb_split/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_rgb_split/fx_rgb_split.kfx"
@@ -522,7 +522,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "e954ab1cf96d6415540c1a14af4fa0cf9473046d12f35f87248ddfb8a0a00621",
+      "sha256": "eb5dd2d5b1fe5de948fbba96c5367d037538a22e722e36cb971b60184dc559d9",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_scanlines_tv/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_scanlines_tv/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_scanlines_tv/fx_scanlines_tv.kfx"
@@ -537,7 +537,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "63fc15eb0f7c24b35babf344cbebb1918cdbf83ae4720ac7c371a17d8b697ee4",
+      "sha256": "f0fa8747af35b403aa2478172523a6c49d528f221f8858516a79c7bb6e97b2cc",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_sepia_classic/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_sepia_classic/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_sepia_classic/fx_sepia_classic.kfx"
@@ -552,7 +552,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "62277e01fe2644be71453688ee698e210be8de444ea91c75d3e7189974a06321",
+      "sha256": "555dba47c1b0353a149a539899b0393ca723a79a3990250ba667996608a9fa3b",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_shockwave/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_shockwave/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_shockwave/fx_shockwave.kfx"
@@ -567,7 +567,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "35b65f7b762de6d44e3472b62b8d863d10819f920fe55939336de79e64314edd",
+      "sha256": "b026bc96512cfb543c4c78ef632499d8d7d8936152d4d2c4635cfc0ce0e40e66",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_soft_flash/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_soft_flash/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_soft_flash/fx_soft_flash.kfx"
@@ -582,7 +582,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "01dad7f830fa95313fb44442df3ed3000269cfe2cd8afc0b62eea7476eabf3a9",
+      "sha256": "91b3b32403de3ba6375adf4ad4397549bdd5668c5f12b093f2698a070c08dcdd",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_soft_focus/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_soft_focus/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_soft_focus/fx_soft_focus.kfx"
@@ -597,7 +597,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "91be81fed115e391dc62594cab488b214b28c1e52e473d1efd7a034419b6d868",
+      "sha256": "a4ff964461c816b9251035493d9c3fba88b0d18d4165536a02cc0bd93d2676dc",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_solarize/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_solarize/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_solarize/fx_solarize.kfx"
@@ -612,7 +612,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "5825ae854d1848c1ed0359b250796785fb982764d87a2a60910a7602ecf88a0d",
+      "sha256": "2aab64c1fd08933c03c738bc1c01f104c41168bcc9afe3cf23cf21ef12f69bad",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_super8/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_super8/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_super8/fx_super8.kfx"
@@ -627,7 +627,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "0a0dbc00d7d642ee2c44e46e82e1b13cf561ac3d49a99d7586ee201d2ab19534",
+      "sha256": "7a47e432455f3a4d8066816ad899297d8335c69eb557035dec0cec36da60ec68",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_swirl/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_swirl/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_swirl/fx_swirl.kfx"
@@ -642,7 +642,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "e02c46e0a72b2c1c3c029dd90b49e5a4f990f62ac9bccbbb6ff67372fe47c5fd",
+      "sha256": "a0a68d6994fe80eefd0c3070fe968e09323f67d0197dff9e984248efcb435be3",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_thermal/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_thermal/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_thermal/fx_thermal.kfx"
@@ -657,7 +657,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "5dfae7709b28149a7798ef2297a80ea66ea7ced9be90cbe05af602a6fd00e988",
+      "sha256": "b75cc7b41780c056bfa7c04e969ca198afbf2890858d17f9185ba0c7ea4442ba",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_tilt_shift/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_tilt_shift/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_tilt_shift/fx_tilt_shift.kfx"
@@ -672,7 +672,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "2a03a233368480998541971696a7328e4a47a41211e891b5b6727175d0da3562",
+      "sha256": "c03d621f9097f68ac1a3db5ae0390493dd0baddd6ec7b22825114baece91bb39",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_unsharp_mask/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_unsharp_mask/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_unsharp_mask/fx_unsharp_mask.kfx"
@@ -687,7 +687,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "4d471b5d85ee2a442c98c20714723358028e35f86048f9801b4a80ce2f80d6e2",
+      "sha256": "fb78fdf59408f1292ad84f3be0eb02dcc8756f2305722b41d6427667e0bff87b",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_vertical_blur/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_vertical_blur/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_vertical_blur/fx_vertical_blur.kfx"
@@ -702,7 +702,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "0ae39439d48dc67b9ff8feda9ca889ddc97207fad618ae64188b5d8d2f6b7877",
+      "sha256": "71744fbdc4f0500ee12b2cdb9fad5e02009561efb579483c4fc20ba18b3f8f01",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_vhs_tracking/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_vhs_tracking/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_vhs_tracking/fx_vhs_tracking.kfx"
@@ -717,7 +717,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "54e9ba6cba3938e05ce7586fe2a504dc75fe31063373e580e4bd2e7cc1ffc9bd",
+      "sha256": "5f68c818da2b66647bebcf7a0c597de27c7a36e069bde9a582a12e5faf9210b3",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_vibrance/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_vibrance/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_vibrance/fx_vibrance.kfx"
@@ -732,7 +732,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "95a0aadab08235a97e9777f212598ab4cf2b52fdb6d14d0d763f85417dca42fe",
+      "sha256": "b06c8f6301f2dcf79fadec58821af50c08de93b500bf08d37beea19b15aaab3c",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_water_ripple/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_water_ripple/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_water_ripple/fx_water_ripple.kfx"
@@ -747,7 +747,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "4ff1733f2a9420656dbc41e750ea91f6be363654ee9c8474bb5003dd93d90b0c",
+      "sha256": "99ea9e1ac90f7fa522f61679c3ecceabcda3f5467452d43d5155695749e433e4",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_zoom_blur/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_zoom_blur/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/effects/fx_zoom_blur/fx_zoom_blur.kfx"
@@ -764,7 +764,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "27ec8c15a5b1e5b0c4a1362802bba1482cd8f03e5498730b920d43d2b206fd88",
+      "sha256": "ec28bed49e0e5c4ef677f9c55a788cb1d167a5e712fd2667718844d75de49c5a",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_accordion/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_accordion/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_accordion/tr_accordion.kfx"
@@ -779,7 +779,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "b3ebaec2cd8260ba04158c2141d3f699241c5e4d8748942b2c16fc1e421d2829",
+      "sha256": "001765faf90861fc74be3692fef8086e4c28c56fcb66d5923007d3754dd78a29",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_anaglyph/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_anaglyph/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_anaglyph/tr_anaglyph.kfx"
@@ -794,7 +794,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "6d751974f77ad64a13170b679ef2fea97eaef1d08d128b2a917ae18801f1f89f",
+      "sha256": "b5dfd4f001138535cf919bd9c4e712852d9637da1567bb4595a408c3d961d059",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_bad_bytes/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_bad_bytes/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_bad_bytes/tr_bad_bytes.kfx"
@@ -809,7 +809,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "5a6cc0cfd904b20118f94673917f116ddf364c5f5d8643d977ee55a997f7d382",
+      "sha256": "07588fa6c1da9d7d13872ed8424a06b16d3ec989cc9e317a88ed136432cfb135",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_bounce/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_bounce/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_bounce/tr_bounce.kfx"
@@ -824,7 +824,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "5eced6e01b4bc9157047b4ac3836527b5341222d89289d7e8877ca8fea7da359",
+      "sha256": "79c0938ab95f2d7f21a257418f855c9c2c137d85b0b22f7b5b3c870962f818d8",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_bowtie_h/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_bowtie_h/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_bowtie_h/tr_bowtie_h.kfx"
@@ -839,7 +839,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "05b77c85320f1c3b4564d3acf8d4d5a6e41b09da275b6a1155280f9998241440",
+      "sha256": "786d0530bc1cadac936251835a1ef9b868f7e53e54b9294d3b8c2ab2ec2a88db",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_circle_open/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_circle_open/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_circle_open/tr_circle_open.kfx"
@@ -854,7 +854,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "7cc284038f73c726e2c3203918da889f68d28d258697a04997ba07ada210a818",
+      "sha256": "4073cea3362aa55c9a325822d36e8d0e24174652962a372dbfdb156a2a32b143",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_color_phase/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_color_phase/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_color_phase/tr_color_phase.kfx"
@@ -869,7 +869,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "376a94aeebc76059ab99f16ab3781b5a8d47dd0c8bd59a49271d997061763c6b",
+      "sha256": "689c6c88e4da20198d1fff3a23b93a9ef21fb9ab6469888caafa21ed0c18ffbf",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_crosshatch/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_crosshatch/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_crosshatch/tr_crosshatch.kfx"
@@ -884,7 +884,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "1901ec1254df260ef9a2d2f7243c405048820f83c6ab58723a9e0527fe6735b6",
+      "sha256": "6593b12798d9f9e3580b9b707f8d53b8371b227671248ef971d7db339ab47501",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_crosswarp/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_crosswarp/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_crosswarp/tr_crosswarp.kfx"
@@ -899,7 +899,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "e09638c2fb6c13bea8952afe7d7fb40e035c51bed7124c45ad79d31b2c1af6f3",
+      "sha256": "f561cd4e1d248f7b879b586a8894e0d5c2fbc85365a521350dbf392fdd0e25da",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_cube/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_cube/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_cube/tr_cube.kfx"
@@ -914,7 +914,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "91bbf1d6865e0b47fe5ee3fe1c28adf360bc80c26385df26a41565851615aa61",
+      "sha256": "4af0a34e17d61edb37a7cbb2af1f32e86f5c5e74f4b155ff09d6f185fcc75481",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_directional/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_directional/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_directional/tr_directional.kfx"
@@ -929,7 +929,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "93c9fd404b8d814e6bf39c049f6d074497d8e0339d283fac8b4a1b16fb448f39",
+      "sha256": "c210aa5dd9d5482a246c2063b0022bcd2dc308e0df4466d373c4c3afd7e41dcc",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_directional_scaled/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_directional_scaled/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_directional_scaled/tr_directional_scaled.kfx"
@@ -944,7 +944,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "044ca746e88454e1fb02141bf3f40c85f9cfd5da40fd61b0b96aba63961241d8",
+      "sha256": "c8f3bd97e1e194dfbce8407d515c26dae252bbddb9c71ce1ffca31653dbf7e38",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_directional_warp/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_directional_warp/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_directional_warp/tr_directional_warp.kfx"
@@ -959,7 +959,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "f5937be1502db115b5531dc0b5cd5d6a3150b1e5da84aea89ea2d36f45c60f38",
+      "sha256": "1912a076d639f58d273ccaf232cfa6ca9a9314edebf9fd480e4de6dfd8415907",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_doorway/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_doorway/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_doorway/tr_doorway.kfx"
@@ -974,7 +974,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "5cbe17dcaa0f4c974390c3aa17eb121876412c1c8011a505c99fa627a98e6e94",
+      "sha256": "f09c362959c86d3d525bc0c1072676b52250927fbdccb6ee9639bac7b2f66a80",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_dreamy/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_dreamy/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_dreamy/tr_dreamy.kfx"
@@ -989,7 +989,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "d5036c0018ee044fc222466fe4377563128fdee5305b9b98507bbabb151cf834",
+      "sha256": "1d8fba6da8d832fc4235851a7287fe585099eb2f0e9f01fd7affd7e337a00531",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_dreamy_zoom/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_dreamy_zoom/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_dreamy_zoom/tr_dreamy_zoom.kfx"
@@ -1004,7 +1004,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "ddf6ad7edf38f9add54ff1ca9181eeaf5463adfe240089e1ac5fbd3ff10d4ba6",
+      "sha256": "fb892e965cafefd447db5ba12ce0f9e669e7e919339ab78404e26e71b613484a",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_fade_color/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_fade_color/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_fade_color/tr_fade_color.kfx"
@@ -1019,7 +1019,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "08e871501b765ec35ddfc3555edf96633cb1c8ca8563f504cfdd9b33af44f5f0",
+      "sha256": "dad78ecce048f9f423cfd9aaa73499dcbb0fca87c6c3b8add99ec785c76c8dab",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_fade_grayscale/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_fade_grayscale/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_fade_grayscale/tr_fade_grayscale.kfx"
@@ -1034,7 +1034,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "dcd8f92e699547c51bb83748ef629eb4fa55d15420434429661caaaebb38c73b",
+      "sha256": "a15b33ef289df6a90ebaf6a3410f7bd7ebc746b4f498ac12f2fdb4da71e9bb0d",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_film_burn/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_film_burn/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_film_burn/tr_film_burn.kfx"
@@ -1049,7 +1049,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "af222b3759ee9f8cd91cdb0650f7ba0704c92fa2b96106fa98ee0b40c90fc80c",
+      "sha256": "e3b31d92a403c298fbea02385ab8d978799ce50a97b5842d666750cf18d53f3d",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_flyeye/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_flyeye/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_flyeye/tr_flyeye.kfx"
@@ -1064,7 +1064,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "df2f28095fc32fe1ea128293aa4d0c160c55b488a394ea79232ee8f31cc8e405",
+      "sha256": "bca3492a80dd05cd9c9ccde34763e346392c8a9f95be19c90553e6c94f349f4b",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_glitch_displace/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_glitch_displace/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_glitch_displace/tr_glitch_displace.kfx"
@@ -1079,7 +1079,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "d5dc9eb1f77afc947493692461722221531d411ad5616a0bb21ce9802005bb49",
+      "sha256": "a85dfe9b4c82c49cefc230ce48d91df12e8e1c99cee6f438ba99f7dbf66775c1",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_glitch_memories/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_glitch_memories/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_glitch_memories/tr_glitch_memories.kfx"
@@ -1094,7 +1094,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "29163731ab498d68bb137fe316ff89e27ef18594893068a15fcb6e9f3c95be93",
+      "sha256": "cec8f24d1f8a70293fbd418db4a4d690643617ae01cab57b5a3e2676008c040f",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_grid_flip/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_grid_flip/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_grid_flip/tr_grid_flip.kfx"
@@ -1109,7 +1109,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "d013e9c5e98998d115644ef0bf1693afbf7466a999a9a87ad3c7c398d842b663",
+      "sha256": "1db46a0bed792b1c67290d8ef247681869b0f66383b761602093f5241f6ff4f3",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_hexagonalize/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_hexagonalize/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_hexagonalize/tr_hexagonalize.kfx"
@@ -1124,7 +1124,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "6866d799316fd07c9ce4baccced30c5641329eed850f64cfc2efd0ded05d85df",
+      "sha256": "42bd810eb46f371e9d64bb6dd413339a4f0e98f6a4da9f3cc361b475a4232ffc",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_kaleidoscope/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_kaleidoscope/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_kaleidoscope/tr_kaleidoscope.kfx"
@@ -1139,7 +1139,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "4caa00e89bb71978b2e226dbed68c86005670f839547692af8c02bf677186bd0",
+      "sha256": "2187df470f41af1b85d25a97ba04ca92e49194a62156660f5ab84879bfc76805",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_luminance_melt/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_luminance_melt/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_luminance_melt/tr_luminance_melt.kfx"
@@ -1154,7 +1154,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "8c18368a7171a51296ff6a354a176db0ed04397fd35143ef6c67051d706e3e15",
+      "sha256": "c1b5a936b973a04d5490edd50f6fea0caffed5e211c73e76443c97dab7cd3c82",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_morph/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_morph/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_morph/tr_morph.kfx"
@@ -1169,7 +1169,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "7fcbe1b0e8de443c37e97af081a01e783ee8a5b65ef5573d484bc3d709134435",
+      "sha256": "fb3e7614803759ead3e03b7a21eee6f5be85ff3b428c20e06720cbe2e03d5e87",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_mosaic/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_mosaic/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_mosaic/tr_mosaic.kfx"
@@ -1184,7 +1184,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "79cb54cc18c2b92b73a4968113fc0f7b90549ba9ab1da491af79a26247b10902",
+      "sha256": "152b3c40370ad16f33258176cc28487d573172daf46cfc637422e5086e130641",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_multiply_blend/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_multiply_blend/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_multiply_blend/tr_multiply_blend.kfx"
@@ -1199,7 +1199,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "7c01d71dfc789fce7ba6e57b77d5ef9d0d7a5611c1f9e04e945bbc711474c600",
+      "sha256": "61e9aeea0cf2c3f6b06cbbf5d3edc8f99137c560037d8a78804b4bcf18bff32a",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_overexposure/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_overexposure/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_overexposure/tr_overexposure.kfx"
@@ -1214,7 +1214,7 @@
       "license": "BSD 3 Clause",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "e778aea476433b03c50b40a4ef020043c56f5d7369fc42e41d36861c9e7debcb",
+      "sha256": "1939300cfaaf6ddaaab35692f9296c506b4d6f722faf270e78204224e4ca894a",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_page_curl/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_page_curl/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_page_curl/tr_page_curl.kfx"
@@ -1229,7 +1229,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "d7cd0957a66241774952c9d490ddfdf5d49584f92c567032233ad6128bf5d68d",
+      "sha256": "4070da9ff02767c41cc72cf992d2a0ffaad6e23087544ba6dd55f533ce6347b3",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_parametric/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_parametric/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_parametric/tr_parametric.kfx"
@@ -1244,7 +1244,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "6963fb4a14c80f1c6680652ec91bc08ad46dee1dab9109942ab2de35d48aed76",
+      "sha256": "261bf5260071ff5482796807126141f0be882a0b24a3b84b51807cc29904a682",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_pinwheel/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_pinwheel/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_pinwheel/tr_pinwheel.kfx"
@@ -1259,7 +1259,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "68d40103448508a31d7ec6afcee282c41b7f425413e7144ca0a85b2102840a2a",
+      "sha256": "6a1ab2bf691b2c016bad0f41404e209336bb40bcf544c03e655d34c994f60d4c",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_pixelize/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_pixelize/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_pixelize/tr_pixelize.kfx"
@@ -1274,7 +1274,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "acd181f5cb8f965c560a9bcfea863c1a7ee12bba0cf1b8ff3f9f498211d7e21b",
+      "sha256": "c0a6265428ffa62fa524f578f12abe33b039cd655a55941cf983f228f6884244",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_polka_dots/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_polka_dots/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_polka_dots/tr_polka_dots.kfx"
@@ -1289,7 +1289,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "bfff651f8b1afbcead02e1a5aa39bd053e2713ee198c7220ebd2970f2a52e103",
+      "sha256": "03b0723176559c82855ba27dad1d7d8847c57edbc847ccd0d4a17bf10a65618a",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_random_squares/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_random_squares/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_random_squares/tr_random_squares.kfx"
@@ -1304,7 +1304,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "2320ce10e54ced8272309b96034388aa542272e19391cfad915ce12573e1ef5f",
+      "sha256": "1963586a54fbdfdf1930b5f6adb3b8614e3bdf388f7d05a49e36d33b53d3899d",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_ripple/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_ripple/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_ripple/tr_ripple.kfx"
@@ -1319,7 +1319,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "622e79bd3ecaff303c25fa9e28069f29f8ec5cf9746460b7ac9f2edc148d4e7b",
+      "sha256": "025919b0b9f2412f40ec884ce5fbf4f24a0fc241c2c8d4a3958e35145130ce34",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_rotate_scale_fade/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_rotate_scale_fade/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_rotate_scale_fade/tr_rotate_scale_fade.kfx"
@@ -1334,7 +1334,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "90ebef13496dc804041303eb847b8d40624a62052ba321090a024e1572b35acc",
+      "sha256": "0b4e52c3425c3b8885539503fc7d79974a7073cb826cfcabf419fd4003af5eb9",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_simple_zoom/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_simple_zoom/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_simple_zoom/tr_simple_zoom.kfx"
@@ -1349,7 +1349,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "28e76a8bb50aae76d1481eea20295d88d00b6eb5a0453a304c27681a04baa392",
+      "sha256": "a2ae9929324ae347ca3dd943af3e6de769147d6316f46ff3f649eea42d6fbfce",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_squeeze/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_squeeze/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_squeeze/tr_squeeze.kfx"
@@ -1364,7 +1364,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "067ffd6c4116783bd0e2136b448aa5a218955c82366ef352fa7eaaf22224446c",
+      "sha256": "c52c9f7d71f74299bd4775324eca3f6e0b0ecaa46eaccbc708606fc8c6d27f00",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_swap/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_swap/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_swap/tr_swap.kfx"
@@ -1379,7 +1379,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "f28bdd0c06d0a2cc5e4fc75e29078a1abdcab681305391af6006b5e4e8b4a526",
+      "sha256": "2b50c1887cc989c2ab7d528a80a34206b010ad14e8021f117e7ff9312e572c17",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_swirl/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_swirl/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_swirl/tr_swirl.kfx"
@@ -1394,7 +1394,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "c9eacb36bc2d00dd26920ff21b631db7e608d1d1e436effccce7f951aa14e212",
+      "sha256": "469d88128f86dc1ca004d903bd5af691451da3b30b082cb1bea554cec5dd3ccc",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_tangent_blur/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_tangent_blur/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_tangent_blur/tr_tangent_blur.kfx"
@@ -1409,7 +1409,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "c1896c7f61a73382974cd5772ce973ccbddc7940de8025ba01d0225b26e55518",
+      "sha256": "ba81f491089bc93010387879cf06f164adcd5b39ffcbdd93f475b9b36b8552f1",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_tv_static/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_tv_static/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_tv_static/tr_tv_static.kfx"
@@ -1424,7 +1424,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "4235a00bebc72b914c14445b1199e616ec6d8075d18650f5ac68024fe1d087ac",
+      "sha256": "c31fa730b4c05e84c6ff6d8833eb023eaa8ea22f2aa78d066829064cac7ef2f3",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_water_drop/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_water_drop/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_water_drop/tr_water_drop.kfx"
@@ -1439,7 +1439,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "d121dfc41282f4a230a765560b663d2b975bb4c3d76ee49c4a372dfc740f7fd3",
+      "sha256": "06b84f6143150f14e742635c69e6152951f3d6a172dfc5d9964cd61cc1ca1f7e",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_wind/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_wind/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_wind/tr_wind.kfx"
@@ -1454,7 +1454,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "7f46d35ffc9bdb90685c6760461d5c7ef234dd6f9d47d0b882885b8127e6812d",
+      "sha256": "a109d816ecbded81340e101b111b926e0a61dfcfd9152231baa9a8c92b4e91c8",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_window_blinds/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_window_blinds/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_window_blinds/tr_window_blinds.kfx"
@@ -1469,7 +1469,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "source": "official",
-      "sha256": "91ee315d7d353aa9e89e5fc204a851d5a14c9d93c3808182948ebd000ff5baf2",
+      "sha256": "79b4992740d87d0dd1f9dcbd2a063df3f5150436a7ef4cfbc1c5b5f0a69666fb",
       "thumbUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_zoom_circles/thumb.webp",
       "previewUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_zoom_circles/preview.mp4",
       "kfxUrl": "https://raw.githubusercontent.com/Saimonsanbr/korokara-fx-library/main/transitions/tr_zoom_circles/tr_zoom_circles.kfx"
